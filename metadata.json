@@ -1,0 +1,6 @@
+
+{
+  "name": "ZapWrapped - Sua Retrospectiva do WhatsApp",
+  "description": "Uma aplicação para analisar conversas do WhatsApp e gerar uma retrospectiva visual estilo Wrapped, com estatísticas de emojis, mensagens, e momentos especiais.",
+  "requestFramePermissions": []
+}
